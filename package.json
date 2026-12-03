@@ -1,0 +1,12 @@
+{
+  "name": "horror-multiplayer-deploy",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "build": "unzip -o horror-multiplayer-stage1.zip && npm install --prefix horror-multiplayer && npm run build --prefix horror-multiplayer",
+    "start": "npm start --prefix horror-multiplayer"
+  }
+}
